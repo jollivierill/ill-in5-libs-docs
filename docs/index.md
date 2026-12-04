@@ -83,6 +83,7 @@ Main features:
 | [Reference][ew-params] | Every option, with its default value |
 | [Troubleshooting][ew-faq] | Error messages and their causes |
 | [Example scripts][ew-examples] | `test_ewald_simple.py` (plain Python), `test_ewald_inside_mtd.py` (Workbench) |
+| [Changelog][ew-changelog] | What changed in each version |
 | [Releases][ew-releases] | Tagged versions (current: v1.0.0) |
 
 ---
@@ -118,4 +119,5 @@ The site is built with [Zensical](https://zensical.org/) from the
 [ew-params]: https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/docs/user_manual.md#8-reference
 [ew-faq]: https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/docs/user_manual.md#9-troubleshooting
 [ew-examples]: https://github.com/jollivierill/ill-in5-xtal-orientation/tree/main/tests
+[ew-changelog]: https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/CHANGELOG.md
 [ew-releases]: https://github.com/jollivierill/ill-in5-xtal-orientation/releases

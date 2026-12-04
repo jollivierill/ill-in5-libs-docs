@@ -30,6 +30,7 @@ nav = [
     { "Reference" = "https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/docs/user_manual.md#8-reference" },
     { "Troubleshooting" = "https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/docs/user_manual.md#9-troubleshooting" },
     { "Example scripts" = "https://github.com/jollivierill/ill-in5-xtal-orientation/tree/main/tests" },
+    { "Changelog" = "https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/CHANGELOG.md" },
   ] },
   { "Markdown in 5min" = "markdown.md" },
   { "User guide" = [
