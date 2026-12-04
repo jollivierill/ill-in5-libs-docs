@@ -30,7 +30,7 @@ nav = [
   { "FAQ" = "faq.md" },
 ]
 
-# extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
@@ -57,7 +57,7 @@ features = [
   # "navigation.instant.progress",
   "navigation.path",
   # "navigation.prune",
-  "navigation.sections",
+  # "navigation.sections",  # off: groups show as collapsible submenus, not flat section headers
   # "navigation.tabs",
   # "navigation.tabs.sticky",
   "navigation.top",

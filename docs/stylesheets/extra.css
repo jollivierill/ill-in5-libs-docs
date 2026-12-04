@@ -1,0 +1,18 @@
+/* Larger text everywhere (menu, page, header).
+   The theme's defaults are 125%, and 137.5% / 150% on wide screens:
+   each is raised by one step (12.5%). Use another step for bigger text. */
+html {
+  font-size: 137.5%;
+}
+@media screen and (min-width: 100em) {
+  html { font-size: 150%; }
+}
+@media screen and (min-width: 125em) {
+  html { font-size: 162.5%; }
+}
+
+/* Top-level entries of the left menu in bold; their sub-entries stay normal. */
+.md-nav--primary > .md-nav__list > .md-nav__item > .md-nav__link,
+.md-nav--primary > .md-nav__list > .md-nav__item > .md-nav__container > .md-nav__link {
+  font-weight: 700;
+}
