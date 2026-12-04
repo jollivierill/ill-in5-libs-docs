@@ -4,18 +4,28 @@ site_name = "Documentation"
 # site_description = "ill in5 data reduction & analysis documentation"
 # site_author = "Jacques Ollivier (ollivier@ill.fr)"
 
-# copyright = "Copyright &copy; 2026 Your name"
+# copyright = "Copyright &copy; 2026 jollivierill"
 
 # repo_url = "https://github.com/jollivierill/ill-in5-libs-docs.git"
 # repo_name = "ill-in5-libs-docs"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
+  { "Home" = "index.md" },
+  # Library documents live in their own repositories: keep in step with docs/index.md.
+  { "reductionlib" = [
+    { "Overview (README)" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/README.md" },
+    { "User manual" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md" },
+    { "Parameter reference" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#8-complete-parameter-reference" },
+    { "Recipes" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#9-ready-to-use-recipes" },
+    { "Troubleshooting and FAQ" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#11-troubleshooting-and-faq" },
+    { "Example scripts" = "https://github.com/jollivierill/mtd-in5-algolibs/tree/main/tests" },
+    { "Mantid bug reports" = "https://github.com/jollivierill/mtd-in5-algolibs/tree/main/docs/mantid-bug-report" },
+  ] },
   { "Markdown in 5min" = "markdown.md" },
-   { "User guide" = [
-    "guide/reductionlib.md",
-    "guide/configure.md",
+  { "User guide" = [
+    { "Reduction" = "reduction.md" },
+    { "Orientation" = "orientation.md" },
   ] },
   { "FAQ" = "faq.md" },
 ]

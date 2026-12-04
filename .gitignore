@@ -1,7 +1,6 @@
 
 site/
-.zezical_env/
-*.bak,*.bck
+.zensicate_env/
 
 # Conda environments
 conda-meta/

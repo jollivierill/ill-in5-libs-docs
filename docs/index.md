@@ -1,174 +1,73 @@
 ---
-icon: lucide/rocket
+icon: lucide/library
 ---
 
-# Get started
+# IN5 data reduction and analysis libraries
 
-For full documentation visit [zensical.org](https://zensical.org/docs/).
+This site gathers the documentation for the Python libraries used to reduce
+and analyse data from **IN5**, the time-of-flight spectrometer at the
+[Institut Laue-Langevin (ILL)](https://www.ill.eu/). The libraries run inside
+[Mantid](https://www.mantidproject.org/).
 
-## Commands
+Each library keeps its documentation in its own repository. This page
+introduces each library briefly and links to its documents. The same links
+are in the menu on the left.
 
-* [`zensical new`][new] - Create a new project
-* [`zensical serve`][serve] - Start local web server
-* [`zensical build`][build] - Build your site
+| Library | Purpose | Repository |
+|---|---|---|
+| [**reductionlib**](#reductionlib) | Reduces IN5 data in one call, from raw NeXus files to S(Q, ω) and S(2θ, ω) | [`mtd-in5-algolibs`][algolibs-repo] |
 
-  [new]: https://zensical.org/docs/usage/new/
-  [serve]: https://zensical.org/docs/usage/preview/
-  [build]: https://zensical.org/docs/usage/build/
+---
 
-## Examples
+## reductionlib
 
-### Admonitions
+**Reduces IN5 time-of-flight data in one call, using Mantid.**
 
-> Go to [documentation](https://zensical.org/docs/authoring/admonitions/)
+`reductionlib` turns raw IN5 NeXus files into normalised, background-subtracted
+spectra, S(Q, ω) and S(2θ, ω), with a single `reduce(...)` call. It wraps
+Mantid's official **DirectILL** algorithms, so you do not have to chain them
+yourself. It can also process a whole series of samples, for example a
+temperature scan, in one go.
 
-!!! note
+Main features:
 
-    This is a **note** admonition. Use it to provide helpful information.
+- Mantid run syntax (`"317129-317136"`, `"317129+317131"`) and batches of samples
+- Normalisation to the monitor or the counting time, and to vanadium
+- Subtraction of the empty container and cadmium, and of a flat background
+- Detector masking by 2θ range, by detector ID or from a mask file
+- Self-shielding (self-absorption) correction, with three Mantid methods
+- Output to NeXus S(Q, ω) and S(2θ, ω), and to NXSPE for MSlice or Horace
 
-!!! warning
+| Document | What you will find |
+|---|---|
+| [Overview (README)][rl-readme] | Features, requirements, installation, quick start, output files, known limitations |
+| [User manual][rl-manual] | Full guide for non-specialists, from a first reduction to advanced use |
+| [Quick start][rl-quick] | A first reduction in a few lines |
+| [Parameter reference][rl-params] | Every option, with its default value |
+| [Recipes][rl-recipes] | Ready-to-use scripts for common cases |
+| [Troubleshooting and FAQ][rl-faq] | Error messages and frequently asked questions |
+| [Example scripts][rl-examples] | Runnable examples (`exampleA.py` … `exampleE.py`) |
+| [Mantid bug reports][rl-bugs] | Mantid issues found while writing the library, with reproducers and patches |
 
-    This is a **warning** admonition. Be careful!
+---
 
-### Details
+## About this site
 
-> Go to [documentation](https://zensical.org/docs/authoring/admonitions/#collapsible-blocks)
+The site is built with [Zensical](https://zensical.org/) from the
+[`ill-in5-libs-docs`][docs-repo] repository.
 
-??? info "Click to expand for more info"
+- [Markdown in 5 min](markdown.md): the Markdown syntax used on these pages
 
-    This content is hidden until you click to expand it.
-    Great for FAQs or long explanations.
+<!-- Link definitions: shared by GitHub and Zensical. Keep in step with the nav in zensical.toml. -->
 
-## Code Blocks
+[algolibs-repo]: https://github.com/jollivierill/mtd-in5-algolibs
+[docs-repo]: https://github.com/jollivierill/ill-in5-libs-docs
 
-> Go to [documentation](https://zensical.org/docs/authoring/code-blocks/)
-
-``` python hl_lines="2" title="Code blocks"
-def greet(name):
-    print(f"Hello, {name}!")  # (1)!
-
-
-greet("Python")
-```
-
-1.  > Go to [documentation](https://zensical.org/docs/authoring/code-blocks/#code-annotations)
-
-    Code annotations allow to attach notes to lines of code.
-
-Code can also be highlighted inline: `#!python print("Hello, Python!")`.
-
-## Content tabs
-
-> Go to [documentation](https://zensical.org/docs/authoring/content-tabs/)
-
-=== "Python"
-
-    ``` python
-    print("Hello from Python!")
-    ```
-
-=== "Rust"
-
-    ``` rs
-    println!("Hello from Rust!");
-    ```
-
-## Diagrams
-
-> Go to [documentation](https://zensical.org/docs/authoring/diagrams/)
-
-``` mermaid
-graph LR
-  A[Start] --> B{Error?};
-  B -->|Yes| C[Hmm...];
-  C --> D[Debug];
-  D --> B;
-  B ---->|No| E[Yay!];
-```
-
-## Footnotes
-
-> Go to [documentation](https://zensical.org/docs/authoring/footnotes/)
-
-Here's a sentence with a footnote.[^1]
-
-Hover it, to see a tooltip.
-
-[^1]: This is the footnote.
-
-
-## Formatting
-
-> Go to [documentation](https://zensical.org/docs/authoring/formatting/)
-
-- ==This was marked (highlight)==
-- ^^This was inserted (underline)^^
-- ~~This was deleted (strikethrough)~~
-- H~2~O
-- A^T^A
-- ++ctrl+alt+del++
-
-## Icons, Emojis
-
-> Go to [documentation](https://zensical.org/docs/authoring/icons-emojis/)
-
-* :sparkles: `:sparkles:`
-* :rocket: `:rocket:`
-* :tada: `:tada:`
-* :memo: `:memo:`
-* :eyes: `:eyes:`
-
-## Maths
-
-> Go to [documentation](https://zensical.org/docs/authoring/math/)
-
-$$
-\cos x=\sum_{k=0}^{\infty}\frac{(-1)^k}{(2k)!}x^{2k}
-$$
-
-!!! warning "Needs configuration"
-    Note that MathJax is included via a `script` tag on this page and is not
-    configured in the generated default configuration to avoid including it
-    in a pages that do not need it. See the documentation for details on how
-    to configure it on all your pages if they are more Maths-heavy than these
-    simple starter pages.
-
-<script id="MathJax-script" src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
-<script>
-  window.MathJax = {
-    tex: {
-      inlineMath: [["\\(", "\\)"]],
-      displayMath: [["\\[", "\\]"]],
-      processEscapes: true,
-      processEnvironments: true
-    },
-    options: {
-      ignoreHtmlClass: ".*|",
-      processHtmlClass: "arithmatex"
-    }
-  };
-
-  document$.subscribe(() => {
-    MathJax.startup.output.clearCache()
-    MathJax.typesetClear()
-    MathJax.texReset()
-    MathJax.typesetPromise()
-  })
-</script>
-
-## Task Lists
-
-> Go to [documentation](https://zensical.org/docs/authoring/lists/#using-task-lists)
-
-* [x] Install Zensical
-* [x] Configure `zensical.toml`
-* [x] Write amazing documentation
-* [ ] Deploy anywhere
-
-## Tooltips
-
-> Go to [documentation](https://zensical.org/docs/authoring/tooltips/)
-
-[Hover me][example]
-
-  [example]: https://example.com "I'm a tooltip!"
+[rl-readme]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/README.md
+[rl-manual]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md
+[rl-quick]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#3-quick-start-your-first-reduction
+[rl-params]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#8-complete-parameter-reference
+[rl-recipes]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#9-ready-to-use-recipes
+[rl-faq]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#11-troubleshooting-and-faq
+[rl-examples]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/tests
+[rl-bugs]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/docs/mantid-bug-report
