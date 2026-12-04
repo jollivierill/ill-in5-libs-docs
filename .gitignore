@@ -1,0 +1,106 @@
+
+site/
+.zezical_env/
+*.bak,*.bck
+
+# Conda environments
+conda-meta/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs/Zensical documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+
+
+# PyPI configuration file
+.pypirc
+
+# Marimo
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Back-up / editor temporary files
+*.bck
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.tmp
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+
+# macOS file management
+.DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
+Icon?
+
+# Windows / Linux file manager artefacts
+Thumbs.db
+desktop.ini
+.directory
+.Trash-*
+.nfs*
+
+# PDF files
+*.pdf
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE settings
+.vscode/
+.idea/
+.spyproject/
+.spyderproject
+
+# Logs
+*.log
