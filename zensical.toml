@@ -32,6 +32,16 @@ nav = [
     { "Example scripts" = "https://github.com/jollivierill/ill-in5-xtal-orientation/tree/main/tests" },
     { "Changelog" = "https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/CHANGELOG.md" },
   ] },
+  { "laueorient" = [
+    { "Overview (README)" = "https://github.com/jollivierill/ill-in5-laue/blob/main/README.md" },
+    { "User manual" = "https://github.com/jollivierill/ill-in5-laue/blob/main/docs/user_manual.md" },
+    { "Alignment workflow" = "https://github.com/jollivierill/ill-in5-laue/blob/main/docs/user_manual.md#7-alignment-workflow-and-worked-example" },
+    { "Parameter reference" = "https://github.com/jollivierill/ill-in5-laue/blob/main/docs/user_manual.md#8-parameter-reference" },
+    { "Command line" = "https://github.com/jollivierill/ill-in5-laue/blob/main/docs/user_manual.md#10-command-line" },
+    { "Troubleshooting" = "https://github.com/jollivierill/ill-in5-laue/blob/main/docs/user_manual.md#12-troubleshooting" },
+    { "Example scripts" = "https://github.com/jollivierill/ill-in5-laue/tree/main/examples" },
+    { "Changelog" = "https://github.com/jollivierill/ill-in5-laue/blob/main/CHANGELOG.md" },
+  ] },
   { "Markdown in 5min" = "markdown.md" },
   { "User guide" = [
     { "Reduction" = "reduction.md" },
