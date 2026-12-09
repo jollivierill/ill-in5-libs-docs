@@ -23,15 +23,17 @@ See also the [reductionlib page](reductionlib/index.md).
 
 To reduce a single-crystal rotation scan to one NXSPE file per run, for
 Horace or MSlice, use **reductionlibSX**: one `reduceSX(...)` call, with the
-rotation angle Psi taken from the `SRot` log. It can also reduce the new runs
-as they are measured (watch mode).
+rotation angle Psi taken from the `SRot` log. Its development version also
+reduces the new runs automatically during the measurement, and stops if the
+measurement conditions change.
 
-Everything is in the **[reductionlibSX README][sx-readme]**. Good places to start:
+Everything is in the **[reductionlibSX user manual][sx-manual]**. Good places to start:
 
-- [Quick start][sx-quick]
-- [Examples][sx-examples]
-- [Parameters][sx-params]
-- [Troubleshooting][sx-faq]
+- [Before you start][sx-before]
+- [Quick start: your first rotation scan][sx-quick]
+- [Automatic reduction during the measurement][sx-auto]
+- [Ready-to-use recipes][sx-recipes]
+- [Troubleshooting and FAQ][sx-faq]
 
 See also the [reductionlibSX page](reductionlibSX/index.md).
 
@@ -41,8 +43,9 @@ See also the [reductionlibSX page](reductionlibSX/index.md).
 [rl-quick]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md#3-quick-start-your-first-reduction
 [rl-recipes]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md#9-ready-to-use-recipes
 [rl-faq]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md#11-troubleshooting-and-faq
-[sx-readme]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md
-[sx-quick]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#quick-start
-[sx-examples]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#examples
-[sx-params]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#parameters
-[sx-faq]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#troubleshooting
+[sx-manual]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md
+[sx-before]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#2-before-you-start
+[sx-quick]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#3-quick-start-your-first-rotation-scan
+[sx-auto]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#8-automatic-reduction-during-the-measurement
+[sx-recipes]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#10-ready-to-use-recipes
+[sx-faq]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#12-troubleshooting-and-faq

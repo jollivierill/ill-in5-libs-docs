@@ -27,11 +27,12 @@ nav = [
   { "reductionlibSX" = [
     "reductionlibSX/index.md",                # page shown when the title is clicked
     { "Overview (README)" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md" },
-    { "Quick start" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#quick-start" },
-    { "Examples" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#examples" },
-    { "Parameter reference" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#parameters" },
-    { "Troubleshooting" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#troubleshooting" },
-    { "Changes from the previous version" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#changes-from-the-previous-version" },
+    { "Development version" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/README.md" },
+    { "User manual" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md" },
+    { "Automatic reduction" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#8-automatic-reduction-during-the-measurement" },
+    { "Parameter reference" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#9-complete-parameter-reference" },
+    { "Recipes" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#10-ready-to-use-recipes" },
+    { "Troubleshooting and FAQ" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#12-troubleshooting-and-faq" },
     { "Example scripts" = "https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlibSX/tests" },
   ] },
   { "ewald" = [

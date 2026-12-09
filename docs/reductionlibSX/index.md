@@ -18,25 +18,34 @@ Main features:
   diagnostics, 2θ range
 - Energy grid common to all files, including the natural steps of the TOF channels
 - Pixel grouping N × N, to reduce the file size and the Horace processing time
-- Watch mode: the new runs are reduced as they are measured
+- **Automatic reduction** during the measurement (development version): the new
+  runs are reduced as they are measured, and the reduction stops if the
+  wavelength, acquisition mode, temperature, field or pressure setpoint changes
+
+The stable version is `reductionlibSX/reductionlibSX.py`; the development
+version, with the automatic reduction, is in `reductionlibSX/dev/`.
 
 | Document | What you will find |
 |---|---|
-| [Overview (README)][sx-readme] | Features, how it works, quick start, examples, parameters |
+| [Overview (README)][sx-readme] | Features, quick start, examples, parameters, changes from the previous version |
+| [Development version][sx-dev] | Automatic reduction: conditions checked, starting, following and stopping it |
+| [User manual][sx-manual] | Full guide for non-specialists, stable and development versions |
 | [Quick start][sx-quick] | A first rotation scan in a few lines |
-| [Examples][sx-examples-readme] | Empty container, masks, energy grid and pixel grouping, watch mode, object-oriented interface |
+| [Automatic reduction][sx-auto] | Reducing the new runs during the measurement |
 | [Parameter reference][sx-params] | Every option, with its default value |
-| [Troubleshooting][sx-faq] | Error messages and their causes |
-| [Changes from the previous version][sx-changes] | Bugs fixed, and what changes for existing scripts |
-| [Example scripts][sx-examples] | `example_reduction.py`, a complete reduction script, and the unit tests |
+| [Recipes][sx-recipes] | Ready-to-use scripts for common cases |
+| [Troubleshooting and FAQ][sx-faq] | Error messages and frequently asked questions |
+| [Example scripts][sx-examples] | `example_reduction.py`, and in `dev/tests/` the automatic reduction from a terminal or from Workbench |
 
 <!-- Link definitions. Keep in step with the nav in zensical.toml. -->
 
 [algolibs-repo]: https://github.com/jollivierill/mtd-in5-algolibs
 [sx-readme]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md
-[sx-quick]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#quick-start
-[sx-examples-readme]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#examples
-[sx-params]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#parameters
-[sx-faq]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#troubleshooting
-[sx-changes]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#changes-from-the-previous-version
+[sx-dev]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/README.md
+[sx-manual]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md
+[sx-quick]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#3-quick-start-your-first-rotation-scan
+[sx-auto]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#8-automatic-reduction-during-the-measurement
+[sx-params]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#9-complete-parameter-reference
+[sx-recipes]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#10-ready-to-use-recipes
+[sx-faq]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#12-troubleshooting-and-faq
 [sx-examples]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlibSX/tests
