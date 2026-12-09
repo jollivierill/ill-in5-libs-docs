@@ -12,8 +12,10 @@ site_name = "Documentation"
 
 nav = [
   { "Home" = "index.md" },
-  # Library documents live in their own repositories: keep in step with docs/index.md.
+  # A click on a library's title opens its page (first entry, docs/<library>/index.md);
+  # the other entries open its documents in its repository. Keep them in step with that page.
   { "reductionlib" = [
+    "reductionlib/index.md",                # page shown when the title is clicked
     { "Overview (README)" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/README.md" },
     { "User manual" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md" },
     { "Parameter reference" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md#8-complete-parameter-reference" },
@@ -23,6 +25,7 @@ nav = [
     { "Mantid bug reports" = "https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlib/docs/mantid-bug-report" },
   ] },
   { "reductionlibSX" = [
+    "reductionlibSX/index.md",                # page shown when the title is clicked
     { "Overview (README)" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md" },
     { "Quick start" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#quick-start" },
     { "Examples" = "https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md#examples" },
@@ -32,6 +35,7 @@ nav = [
     { "Example scripts" = "https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlibSX/tests" },
   ] },
   { "ewald" = [
+    "ewald/index.md",                # page shown when the title is clicked
     { "Overview (README)" = "https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/README.md" },
     { "User manual" = "https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/docs/user_manual.md" },
     { "In Mantid Workbench" = "https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/docs/user_manual.md#31-in-mantid-workbench" },
@@ -42,6 +46,7 @@ nav = [
     { "Changelog" = "https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/CHANGELOG.md" },
   ] },
   { "laueorient" = [
+    "laueorient/index.md",                # page shown when the title is clicked
     { "Overview (README)" = "https://github.com/jollivierill/ill-in5-laue/blob/main/README.md" },
     { "User manual" = "https://github.com/jollivierill/ill-in5-laue/blob/main/docs/user_manual.md" },
     { "Alignment workflow" = "https://github.com/jollivierill/ill-in5-laue/blob/main/docs/user_manual.md#7-alignment-workflow-and-worked-example" },

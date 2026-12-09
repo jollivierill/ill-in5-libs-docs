@@ -27,7 +27,11 @@ ill-in5-libs-docs/
 ├── zensical.toml               # site settings and left menu (nav)
 ├── requirements.txt            # Python packages to build the site
 ├── docs/                       # the pages
-│   ├── index.md                # home page: one section per library
+│   ├── index.md                # home page: introduction and table of the libraries
+│   ├── reductionlib/index.md   # one page per library: features and its documents
+│   ├── reductionlibSX/index.md
+│   ├── ewald/index.md
+│   ├── laueorient/index.md
 │   ├── reduction.md            # user guide: reductionlib, reductionlibSX
 │   ├── orientation.md          # user guide: ewald, laueorient
 │   ├── faq.md
@@ -56,12 +60,18 @@ on GitHub Pages. It can also be started by hand from the Actions tab
 
 ## Adding or changing a library
 
+Each library has its own page, `docs/<library>/index.md`: features, a table of
+its documents, and the link definitions at the bottom (`[rl-readme]: https://...`).
+In the menu, a click on the library's title opens this page; the entries under
+the title open the documents in the library's repository.
+
 The links to a library's documents are written in **two places**, to keep in step:
 
-1. **`zensical.toml`**, `nav`: the menu group of the library (one entry per document).
-2. **`docs/index.md`**: the row in the library table, the library's section
-   (features and a table of its documents), and the link definitions at the
-   bottom of the file (`[rl-readme]: https://...`).
+1. **`zensical.toml`**, `nav`: the menu group of the library. Its first entry is
+   the library's page (`"reductionlib/index.md"`), then one entry per document.
+2. **`docs/<library>/index.md`**: the library's page.
+
+For a new library, also add its row to the table of the home page, `docs/index.md`.
 
 Add the library to the matching user-guide page (`docs/reduction.md` or
 `docs/orientation.md`) too. Links to a section of a manual use GitHub's heading

@@ -17,7 +17,7 @@ Everything is in the **[reductionlib user manual][rl-manual]**. Good places to s
 - [Ready-to-use recipes][rl-recipes]
 - [Troubleshooting and FAQ][rl-faq]
 
-See also the [reductionlib entry on the home page](index.md#reductionlib).
+See also the [reductionlib page](reductionlib/index.md).
 
 ## Single crystals: reductionlibSX
 
@@ -35,7 +35,7 @@ Everything is in the **[reductionlibSX user manual][sx-manual]**. Good places to
 - [Ready-to-use recipes][sx-recipes]
 - [Troubleshooting and FAQ][sx-faq]
 
-See also the [reductionlibSX entry on the home page](index.md#reductionlibsx).
+See also the [reductionlibSX page](reductionlibSX/index.md).
 
 [repo]: https://github.com/jollivierill/mtd-in5-algolibs
 [rl-manual]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md

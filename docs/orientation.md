@@ -14,7 +14,7 @@ places to start:
 - [Orienting a crystal, step by step][steps]
 - [Troubleshooting][faq]
 
-See also the [ewald entry on the home page](index.md#ewald).
+See also the [ewald page](ewald/index.md).
 
 ## Before the experiment: Laue alignment
 
@@ -30,7 +30,7 @@ Everything is in the **[laueorient user manual][lo-manual]**. Good places to sta
 - [Alignment workflow and worked example][lo-workflow]
 - [Troubleshooting][lo-faq]
 
-See also the [laueorient entry on the home page](index.md#laueorient).
+See also the [laueorient page](laueorient/index.md).
 
 [manual]: https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/docs/user_manual.md
 [pdf]: https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/docs/user_manual.pdf
