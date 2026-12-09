@@ -9,13 +9,15 @@ and analyse data from **IN5**, the time-of-flight spectrometer at the
 [Institut Laue-Langevin (ILL)](https://www.ill.eu/). The libraries run inside
 [Mantid](https://www.mantidproject.org/).
 
-Each library keeps its documentation in its own repository. This page
+Each library keeps its documentation next to its code on GitHub; the two
+reduction libraries share the `mtd-in5-algolibs` repository. This page
 introduces each library briefly and links to its documents. The same links
 are in the menu on the left.
 
 | Library | Purpose | Repository |
 |---|---|---|
-| [**reductionlib**](#reductionlib) | Reduces IN5 data in one call, from raw NeXus files to S(Q, ω) and S(2θ, ω) | [`mtd-in5-algolibs`][algolibs-repo] |
+| [**reductionlib**](#reductionlib) | Reduces IN5 data in one call, from raw NeXus files to S(Q, ω) and S(2θ, ω) | [`mtd-in5-algolibs/reductionlib`][rl-dir] |
+| [**reductionlibSX**](#reductionlibsx) | Reduces IN5 single-crystal rotation scans to one NXSPE file per run, for Horace or MSlice | [`mtd-in5-algolibs/reductionlibSX`][sx-dir] |
 | [**ewald**](#ewald) | Orients a single crystal: interactive Ewald construction in the scattering plane | [`ill-in5-xtal-orientation`][xtal-repo] |
 | [**laueorient**](#laueorient) | Aligns a single crystal from back-scattering Laue images (OrientExpress), all crystal systems | [`ill-in5-laue`][laue-repo] |
 
@@ -50,6 +52,47 @@ Main features:
 | [Troubleshooting and FAQ][rl-faq] | Error messages and frequently asked questions |
 | [Example scripts][rl-examples] | Runnable examples (`exampleA.py` … `exampleE.py`) |
 | [Mantid bug reports][rl-bugs] | Mantid issues found while writing the library, with reproducers and patches |
+
+---
+
+## reductionlibSX
+
+**Reduces IN5 single-crystal rotation scans in one call, using Mantid.**
+
+`reductionlibSX` is the single-crystal companion of `reductionlib`, in the same
+[`mtd-in5-algolibs`][algolibs-repo] repository. With a single `reduceSX(...)`
+call it turns every raw file of a rotation scan into one normalised NXSPE file,
+with the sample rotation angle Psi taken from the `SRot` log. The files are
+ready for Horace or MSlice. Like `reductionlib`, it wraps Mantid's
+**DirectILL** algorithms.
+
+Main features:
+
+- One NXSPE file per run, `Psi = (Offset − 180) − SRot` (Horace convention)
+- A common elastic-peak reference (ELP) for every run, and vanadium normalisation
+- Empty-container subtraction, one container for all runs or one per run
+- Detector masks combined: counts threshold, whole tubes, mask file, vanadium
+  diagnostics, 2θ range
+- Energy grid common to all files, including the natural steps of the TOF channels
+- Pixel grouping N × N, to reduce the file size and the Horace processing time
+- **Automatic reduction** during the measurement (development version): the new
+  runs are reduced as they are measured, and the reduction stops if the
+  wavelength, acquisition mode, temperature, field or pressure setpoint changes
+
+The stable version is `reductionlibSX/reductionlibSX.py`; the development
+version, with the automatic reduction, is in `reductionlibSX/dev/`.
+
+| Document | What you will find |
+|---|---|
+| [Overview (README)][sx-readme] | Features, quick start, examples, parameters, changes from the previous version |
+| [Development version][sx-dev] | Automatic reduction: conditions checked, starting, following and stopping it |
+| [User manual][sx-manual] | Full guide for non-specialists, stable and development versions |
+| [Quick start][sx-quick] | A first rotation scan in a few lines |
+| [Automatic reduction][sx-auto] | Reducing the new runs during the measurement |
+| [Parameter reference][sx-params] | Every option, with its default value |
+| [Recipes][sx-recipes] | Ready-to-use scripts for common cases |
+| [Troubleshooting and FAQ][sx-faq] | Error messages and frequently asked questions |
+| [Example scripts][sx-examples] | `example_reduction.py`, and in `dev/tests/` the automatic reduction from a terminal or from Workbench |
 
 ---
 
@@ -141,14 +184,26 @@ The site is built with [Zensical](https://zensical.org/) from the
 [laue-repo]: https://github.com/jollivierill/ill-in5-laue
 [docs-repo]: https://github.com/jollivierill/ill-in5-libs-docs
 
-[rl-readme]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/README.md
-[rl-manual]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md
-[rl-quick]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#3-quick-start-your-first-reduction
-[rl-params]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#8-complete-parameter-reference
-[rl-recipes]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#9-ready-to-use-recipes
-[rl-faq]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/docs/user_manual.md#11-troubleshooting-and-faq
-[rl-examples]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/tests
-[rl-bugs]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/docs/mantid-bug-report
+[rl-dir]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlib
+[rl-readme]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/README.md
+[rl-manual]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md
+[rl-quick]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md#3-quick-start-your-first-reduction
+[rl-params]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md#8-complete-parameter-reference
+[rl-recipes]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md#9-ready-to-use-recipes
+[rl-faq]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlib/docs/user_manual.md#11-troubleshooting-and-faq
+[rl-examples]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlib/tests
+[rl-bugs]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlib/docs/mantid-bug-report
+
+[sx-dir]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlibSX
+[sx-readme]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/README.md
+[sx-dev]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/README.md
+[sx-manual]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md
+[sx-quick]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#3-quick-start-your-first-rotation-scan
+[sx-auto]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#8-automatic-reduction-during-the-measurement
+[sx-params]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#9-complete-parameter-reference
+[sx-recipes]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#10-ready-to-use-recipes
+[sx-faq]: https://github.com/jollivierill/mtd-in5-algolibs/blob/main/reductionlibSX/dev/docs/user_manual.md#12-troubleshooting-and-faq
+[sx-examples]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlibSX/tests
 
 [ew-readme]: https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/README.md
 [ew-manual]: https://github.com/jollivierill/ill-in5-xtal-orientation/blob/main/docs/user_manual.md
