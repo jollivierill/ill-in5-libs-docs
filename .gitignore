@@ -103,3 +103,6 @@ htmlcov/
 
 # Logs
 *.log
+
+# Prompts written for AI assistants: never committed
+prompt*.md
