@@ -6,8 +6,9 @@ icon: lucide/library
 
 This site gathers the documentation for the Python libraries used to reduce
 and analyse data from **IN5**, the time-of-flight spectrometer at the
-[Institut Laue-Langevin (ILL)](https://www.ill.eu/). The libraries run inside
-[Mantid](https://www.mantidproject.org/).
+[Institut Laue-Langevin (ILL)](https://www.ill.eu/), and to plan its beam
+time. The data libraries run inside [Mantid](https://www.mantidproject.org/);
+the planner runs in a web browser.
 
 Each library keeps its documentation next to its code on GitHub; the two
 reduction libraries share the `mtd-in5-algolibs` repository. Each library
@@ -21,6 +22,7 @@ open the library's documents directly.
 | [**reductionlibSX**](reductionlibSX/index.md) | Reduces IN5 single-crystal rotation scans to one NXSPE file per run, for Horace or MSlice | [`mtd-in5-algolibs/reductionlibSX`][sx-dir] |
 | [**ewald**](ewald/index.md) | Orients a single crystal: interactive Ewald construction in the scattering plane | [`ill-in5-xtal-orientation`][xtal-repo] |
 | [**laueorient**](laueorient/index.md) | Aligns a single crystal from back-scattering Laue images (OrientExpress), all crystal systems | [`ill-in5-laue`][laue-repo] |
+| [**ganttplan**](ganttplan/index.md) | Plans the IN5 schedule: interactive Gantt chart of the reactor cycles, propositions, allocated experiments and users' availability | [`gantt-schedule/planner`][gp-dir] |
 
 ---
 
@@ -38,3 +40,4 @@ The site is built with [Zensical](https://zensical.org/) from the
 [docs-repo]: https://github.com/jollivierill/ill-in5-libs-docs
 [rl-dir]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlib
 [sx-dir]: https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlibSX
+[gp-dir]: https://github.com/jollivierill/gantt-schedule/tree/master/planner

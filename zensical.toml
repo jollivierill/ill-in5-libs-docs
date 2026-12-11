@@ -57,10 +57,22 @@ nav = [
     { "Example scripts" = "https://github.com/jollivierill/ill-in5-laue/tree/main/examples" },
     { "Changelog" = "https://github.com/jollivierill/ill-in5-laue/blob/main/CHANGELOG.md" },
   ] },
+  { "ganttplan" = [
+    "ganttplan/index.md",                # page shown when the title is clicked
+    { "Overview (README)" = "https://github.com/jollivierill/gantt-schedule/blob/master/planner/README.md" },
+    { "User manual" = "https://github.com/jollivierill/gantt-schedule/blob/master/planner/docs/README.md" },
+    { "Quick start" = "https://github.com/jollivierill/gantt-schedule/blob/master/planner/docs/03_quick_start.md" },
+    { "Checks" = "https://github.com/jollivierill/gantt-schedule/blob/master/planner/docs/06_checks.md" },
+    { "Command line" = "https://github.com/jollivierill/gantt-schedule/blob/master/planner/docs/09_command_line.md" },
+    { "Troubleshooting and FAQ" = "https://github.com/jollivierill/gantt-schedule/blob/master/planner/docs/11_troubleshooting.md" },
+    { "Demonstration schedule" = "https://github.com/jollivierill/gantt-schedule/tree/master/planner/examples" },
+    { "Changelog" = "https://github.com/jollivierill/gantt-schedule/blob/master/planner/CHANGELOG.md" },
+  ] },
   { "Markdown in 5min" = "markdown.md" },
   { "User guide" = [
     { "Reduction" = "reduction.md" },
     { "Orientation" = "orientation.md" },
+    { "Planning" = "planning.md" },
   ] },
   { "FAQ" = "faq.md" },
 ]
