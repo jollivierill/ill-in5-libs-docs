@@ -68,11 +68,22 @@ nav = [
     { "Demonstration schedule" = "https://github.com/jollivierill/gantt-schedule/tree/master/planner/examples" },
     { "Changelog" = "https://github.com/jollivierill/gantt-schedule/blob/master/planner/CHANGELOG.md" },
   ] },
+  { "sysmon" = [
+    "sysmon/index.md",                # page shown when the title is clicked
+    { "Overview (README)" = "https://github.com/jollivierill/ill-in5-utils/blob/main/sysmon/README.md" },
+    { "User manual" = "https://github.com/jollivierill/ill-in5-utils/blob/main/sysmon/docs/user_manual.md" },
+    { "Reading the curves" = "https://github.com/jollivierill/ill-in5-utils/blob/main/sysmon/docs/user_manual.md#4-reading-the-curves" },
+    { "The memory warning" = "https://github.com/jollivierill/ill-in5-utils/blob/main/sysmon/docs/user_manual.md#5-the-memory-warning" },
+    { "Remote computers" = "https://github.com/jollivierill/ill-in5-utils/blob/main/sysmon/docs/user_manual.md#7-watching-a-remote-computer" },
+    { "Troubleshooting and FAQ" = "https://github.com/jollivierill/ill-in5-utils/blob/main/sysmon/docs/user_manual.md#8-troubleshooting-and-faq" },
+    { "Option reference" = "https://github.com/jollivierill/ill-in5-utils/blob/main/sysmon/docs/user_manual.md#9-option-reference" },
+  ] },
   { "Markdown in 5min" = "markdown.md" },
   { "User guide" = [
     { "Reduction" = "reduction.md" },
     { "Orientation" = "orientation.md" },
     { "Planning" = "planning.md" },
+    { "Monitoring" = "monitoring.md" },
   ] },
   { "FAQ" = "faq.md" },
 ]
