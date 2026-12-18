@@ -106,3 +106,6 @@ htmlcov/
 
 # Prompts written for AI assistants: never committed
 prompt*.md
+
+# Personal Markdown memo: kept locally, not published
+docs/markdown.md

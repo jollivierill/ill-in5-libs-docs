@@ -34,8 +34,6 @@ open the library's documents directly.
 The site is built with [Zensical](https://zensical.org/) from the
 [`ill-in5-libs-docs`][docs-repo] repository.
 
-- [Markdown in 5 min](markdown.md): the Markdown syntax used on these pages
-
 <!-- Link definitions. Keep in step with the nav in zensical.toml. -->
 
 [xtal-repo]: https://github.com/jollivierill/ill-in5-xtal-orientation

@@ -88,7 +88,6 @@ nav = [
     { "Troubleshooting and FAQ" = "https://github.com/jollivierill/ill-in5-utils/blob/main/sysmon/docs/user_manual.md#8-troubleshooting-and-faq" },
     { "Option reference" = "https://github.com/jollivierill/ill-in5-utils/blob/main/sysmon/docs/user_manual.md#9-option-reference" },
   ] },
-  { "Markdown in 5min" = "markdown.md" },
   { "User guide" = [
     { "Reduction" = "reduction.md" },
     { "Orientation" = "orientation.md" },

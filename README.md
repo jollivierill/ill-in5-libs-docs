@@ -45,7 +45,6 @@ ill-in5-libs-docs/
 │   ├── planning.md             # user guide: ganttplan
 │   ├── monitoring.md           # user guide: sysmon
 │   ├── faq.md
-│   ├── markdown.md             # Markdown in 5 min
 │   └── stylesheets/extra.css   # larger text, bold top-level menu entries
 └── .github/workflows/docs.yml  # build and deploy to GitHub Pages
 ```
