@@ -57,6 +57,16 @@ nav = [
     { "Example scripts" = "https://github.com/jollivierill/ill-in5-laue/tree/main/examples" },
     { "Changelog" = "https://github.com/jollivierill/ill-in5-laue/blob/main/CHANGELOG.md" },
   ] },
+  { "in5-roi" = [
+    "in5-roi/index.md",                # page shown when the title is clicked
+    { "Overview (README)" = "https://github.com/jollivierill/ill-in5-slits-scans/blob/main/README.md" },
+    { "User guide" = "https://github.com/jollivierill/ill-in5-slits-scans/blob/main/docs/user-guide.md" },
+    { "Tutorial" = "https://github.com/jollivierill/ill-in5-slits-scans/blob/main/docs/user-guide.md#4-tutorial-your-first-roi-integration" },
+    { "Using the CSV results" = "https://github.com/jollivierill/ill-in5-slits-scans/blob/main/docs/user-guide.md#8-using-the-csv-results" },
+    { "Command line" = "https://github.com/jollivierill/ill-in5-slits-scans/blob/main/docs/user-guide.md#9-command-line-batch-mode" },
+    { "Troubleshooting and FAQ" = "https://github.com/jollivierill/ill-in5-slits-scans/blob/main/docs/user-guide.md#11-troubleshooting-and-faq" },
+    { "Example data" = "https://github.com/jollivierill/ill-in5-slits-scans/tree/main/data" },
+  ] },
   { "ganttplan" = [
     "ganttplan/index.md",                # page shown when the title is clicked
     { "Overview (README)" = "https://github.com/jollivierill/gantt-schedule/blob/master/planner/README.md" },
@@ -82,6 +92,7 @@ nav = [
   { "User guide" = [
     { "Reduction" = "reduction.md" },
     { "Orientation" = "orientation.md" },
+    { "Scans" = "scans.md" },
     { "Planning" = "planning.md" },
     { "Monitoring" = "monitoring.md" },
   ] },

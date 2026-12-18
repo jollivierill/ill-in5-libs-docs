@@ -20,6 +20,7 @@ and published on GitHub Pages at every push to `main`.
 | **reductionlibSX** | Reduces IN5 single-crystal rotation scans to one NXSPE file per run, for Horace or MSlice | [`mtd-in5-algolibs/reductionlibSX`](https://github.com/jollivierill/mtd-in5-algolibs/tree/main/reductionlibSX) |
 | **ewald** | Orients a single crystal: interactive Ewald construction in the scattering plane | [`ill-in5-xtal-orientation`](https://github.com/jollivierill/ill-in5-xtal-orientation) |
 | **laueorient** | Aligns a single crystal from back-scattering Laue images (OrientExpress) | [`ill-in5-laue`](https://github.com/jollivierill/ill-in5-laue) |
+| **in5-roi** | Follows a region of the detector (e.g. a Bragg peak) through a scan: intensity versus the scanned variable | [`ill-in5-slits-scans`](https://github.com/jollivierill/ill-in5-slits-scans) |
 | **ganttplan** | Plans the IN5 schedule: interactive Gantt chart replacing the `plan` overview | [`gantt-schedule/planner`](https://github.com/jollivierill/gantt-schedule/tree/master/planner) |
 | **sysmon** | Watches a Linux computer: CPU, memory and network, with a warning before the memory is full | [`ill-in5-utils/sysmon`](https://github.com/jollivierill/ill-in5-utils/tree/main/sysmon) |
 
@@ -35,10 +36,12 @@ ill-in5-libs-docs/
 │   ├── reductionlibSX/index.md
 │   ├── ewald/index.md
 │   ├── laueorient/index.md
+│   ├── in5-roi/index.md
 │   ├── ganttplan/index.md
 │   ├── sysmon/index.md
 │   ├── reduction.md            # user guide: reductionlib, reductionlibSX
 │   ├── orientation.md          # user guide: ewald, laueorient
+│   ├── scans.md                # user guide: in5-roi
 │   ├── planning.md             # user guide: ganttplan
 │   ├── monitoring.md           # user guide: sysmon
 │   ├── faq.md
@@ -81,7 +84,7 @@ The links to a library's documents are written in **two places**, to keep in ste
 For a new library, also add its row to the table of the home page, `docs/index.md`.
 
 Add the library to the matching user-guide page (`docs/reduction.md`,
-`docs/orientation.md`, `docs/planning.md` or `docs/monitoring.md`) too. Links to a section of a manual use GitHub's heading
+`docs/orientation.md`, `docs/scans.md`, `docs/planning.md` or `docs/monitoring.md`) too. Links to a section of a manual use GitHub's heading
 anchors, e.g. `user_manual.md#3-quick-start-your-first-reduction`: when a heading
 of a manual changes, update its anchor here.
 
